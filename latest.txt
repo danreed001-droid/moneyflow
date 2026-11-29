@@ -2,14 +2,15 @@ Cross-asset money flow snapshot
 S&P 500 futures (ES=F): 7,308.25 (+60.50, +0.83%) -- money flowing into equities -- Heavy [3d: +0.74%, Mild, up] [30d: -6.20%, Medium, down]
 Nasdaq 100 futures (NQ=F): 26,765.00 (+375.25, +1.42%) -- money flowing into tech/Nasdaq equities -- Heavy [3d: -0.16%, Flat, flat] [30d: -11.21%, Heavy, down]
 10-Year T-Note futures (ZN=F): 106.53 (-0.30, -0.28%) -- money flowing out of Treasury notes -- Medium [3d: -0.20%, Mild, down] [30d: +0.95%, Mild, up]
-US Dollar Index (DXY): 104.03 (+0.23, +0.22%) -- money flowing into the dollar -- Medium [3d: -0.30%, Mild, down] [30d: +1.97%, Mild, up]
+US Dollar Index (DXY): 104.04 (-0.01, -0.01%) -- little change / roughly flat [3d: +0.22%, Mild, up] [30d: +2.16%, Medium, up]
 Gold futures (GC=F): 3,668.50 (+48.10, +1.33%) -- money flowing into gold -- Medium [3d: +0.47%, Mild, up] [30d: -12.03%, Heavy, down]
 WTI Crude Oil futures (CL=F): 83.08 (-1.34, -1.59%) -- money flowing out of crude oil -- Medium [3d: +3.63%, Heavy, up] [30d: -15.20%, Heavy, down]
-Bitcoin (BTC-USD): 59,836.05 (+520.07, +0.88%) -- money flowing into BTC -- Mild [3h: -0.04%, Flat, flat] [3d: -1.09%, Mild, down] [30d: -22.49%, Heavy, down]
+Bitcoin (BTC-USD): 59,423.74 (+107.76, +0.18%) -- little change / roughly flat [3h: -1.53%, Medium, down] [3d: -1.77%, Mild, down] [30d: -23.02%, Heavy, down]
 
-In: equities (heavy), tech/Nasdaq equities (heavy), the dollar (medium), gold (medium), BTC (mild).
+In: equities (heavy), tech/Nasdaq equities (heavy), gold (medium).
 Out: Treasury notes (medium), crude oil (medium).
-As of: 2026-11-29 17:33 UTC (yfinance/Yahoo real-time feed).
+Flat: the dollar (flat), BTC (flat).
+As of: 2026-11-29 22:29 UTC (yfinance/Yahoo real-time feed).
 Automated informational snapshot, not financial advice.
 
 Futures watchlist (hourly OHLC, last 30 days -- bar count varies by symbol's trading calendar):
