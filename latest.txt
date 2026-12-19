@@ -5,11 +5,11 @@ Nasdaq 100 futures (NQ=F): 27,370.68 (-55.57, -0.20%) -- money flowing out of te
 US Dollar Index (DXY): 106.29 (+0.32, +0.30%) -- money flowing into the dollar -- Medium [3h: +0.14%, Medium, up] [3d: +0.54%, Medium, up] [30d: +4.67%, Heavy, up]
 Gold futures (GC=F): 3,677.90 (-12.90, -0.35%) -- money flowing out of gold -- Mild [3h: +0.14%, Mild, up] [3d: -1.61%, Medium, down] [30d: -10.59%, Heavy, down]
 WTI Crude Oil futures (CL=F): 81.25 (+0.68, +0.84%) -- money flowing into crude oil -- Mild [3h: -0.21%, Mild, down] [3d: +6.80%, Heavy, up] [30d: -10.24%, Medium, down]
-Bitcoin (BTC-USD): 47,265.64 (+1,566.57, +3.43%) -- money flowing into BTC -- Heavy [3h: +0.29%, Flat, flat] [3d: +7.45%, Heavy, up] [30d: -23.64%, Heavy, down]
+Bitcoin (BTC-USD): 47,312.14 (+1,613.07, +3.53%) -- money flowing into BTC -- Heavy [3h: +0.45%, Mild, up] [3d: +7.56%, Heavy, up] [30d: -23.57%, Heavy, down]
 
 In: Treasury notes (mild), the dollar (medium), crude oil (mild), BTC (heavy).
 Out: equities (mild), tech/Nasdaq equities (mild), gold (mild).
-As of: 2026-12-19 13:57 UTC (yfinance/Yahoo real-time feed).
+As of: 2026-12-19 15:25 UTC (yfinance/Yahoo real-time feed).
 Automated informational snapshot, not financial advice.
 
 Futures watchlist (hourly OHLC, last 30 days -- bar count varies by symbol's trading calendar):
