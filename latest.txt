@@ -5,11 +5,12 @@ Nasdaq 100 futures (NQ=F): DATA UNAVAILABLE
 US Dollar Index (DXY): 107.44 (+0.44, +0.41%) -- money flowing into the dollar -- Medium [3h: -0.02%, Flat, flat] [3d: +0.98%, Medium, up] [30d: +3.82%, Medium, up]
 Gold futures (GC=F): DATA UNAVAILABLE
 WTI Crude Oil futures (CL=F): DATA UNAVAILABLE
-Bitcoin (BTC-USD): 47,776.39 (-1,539.37, -3.12%) -- money flowing out of BTC -- Heavy [3h: -2.55%, Heavy, down] [3d: -0.53%, Flat, flat] [30d: -18.84%, Medium, down]
+Bitcoin (BTC-USD): 47,187.98 (-134.08, -0.28%) -- little change / roughly flat [3h: +0.71%, Mild, up] [3d: -1.76%, Mild, down] [30d: -19.84%, Medium, down]
 
 In: the dollar (medium).
-Out: BTC (heavy).
-As of: 2027-01-01 22:37 UTC (yfinance/Yahoo real-time feed).
+Out: none.
+Flat: BTC (flat).
+As of: 2027-01-02 02:33 UTC (yfinance/Yahoo real-time feed).
 Automated informational snapshot, not financial advice.
 
 Futures watchlist (hourly OHLC, last 30 days -- bar count varies by symbol's trading calendar):
